@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/8j8j8/MAP_Prac8.git'
+                git branch: 'main', url: 'https://github.com/8j8j8/MAP_Prac8.git'
             }
         }
 
